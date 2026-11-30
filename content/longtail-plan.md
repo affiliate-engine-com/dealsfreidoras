@@ -42,8 +42,8 @@ Estados: `pendiente` o `publicada`. Añade filas al final. No borres las publica
 - [x] deploy OK
 - [x] verificada en vivo
 - [x] IndexNow (Bing) enviado
-- [ ] indexación solicitada en Google Search Console
-- [ ] correo enviado
+- [x] indexación solicitada en Google Search Console
+- [x] correo enviado
 
 ### 2026-12-07 — /mejor-freidora-de-aire-dos-cestas
 
