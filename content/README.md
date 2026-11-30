@@ -15,6 +15,7 @@ El plan semanal de long-tail y su checklist de publicación están en `longtail-
 | `/best-of/freidora-de-aire-ninja` | freidora de aire ninja | Best-of | `prompts/freidora-de-aire-ninja.md` | Generada | — | 7 modelos, fichas Amazon.es 18 nov 2026 |
 | `/best-of/freidora-de-aire-grande` | freidora de aire grande | Best-of | `prompts/freidora-de-aire-grande.md` | Generada | — | 8 modelos, fichas Amazon.es 18 nov 2026 |
 | `/mejor-freidora-de-aire-barata` | mejor freidora de aire barata | Long-tail | `longtail-plan.md` | Generada | — | Semana del 2026-11-23. Seguimiento en `longtail-plan.md` |
+| `/mejor-freidora-de-aire-4-litros` | mejor freidora de aire 4 litros | Long-tail | `longtail-plan.md` | Generada | — | Semana del 2026-11-30. Seguimiento en `longtail-plan.md` |
 
 **Leyenda de estados:**
 - Pendiente: sin prompt
