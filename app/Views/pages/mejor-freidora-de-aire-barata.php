@@ -32,6 +32,7 @@ $this->setVar('canonical', 'https://dealsfreidoras.es/mejor-freidora-de-aire-bar
 <nav class="related" aria-label="Comparativas">
     <a href="/mejor-freidora-de-aire">Mejores freidoras</a>
     <a href="/mejor-freidora-de-aire-barata">Calidad precio</a>
+    <a href="/mejor-freidora-de-aire-dos-cestas">Dos cestas</a>
     <a href="/best-of/freidora-de-aire-cecotec">Cecotec</a>
     <a href="/best-of/freidora-de-aire-cosori">Cosori</a>
     <a href="/best-of/freidora-de-aire-ninja">Ninja</a>
@@ -41,7 +42,7 @@ $this->setVar('canonical', 'https://dealsfreidoras.es/mejor-freidora-de-aire-bar
     <p class="price-note">Actualizado el 25 de noviembre de 2026. Fichas de producto revisadas el 19 de noviembre de 2026.</p>
 
     <p>La mejor freidora de aire barata no es la que menos botones tiene, sino la que cubre a quiénes coméis sin pagar de más por una segunda cubeta que no vais a usar. En esta página la calidad precio se mira con litros, vatios y el historial de opiniones de Amazon.es, no con un importe fijo. Hay siete modelos de Cecotec y Cosori que ya estaban en las comparativas del sitio: desde una Cosori de 2 litros hasta una Cecotec de 8, pasando por las de 4 y 5,5 litros que cubren la entrada de gama.</p>
-    <p>Si todavía no tienes marca, empieza por la <a href="/mejor-freidora-de-aire">comparativa de las mejores freidoras de aire</a>. Aquí se queda fuera lo que sube el presupuesto por una función que igual no necesitas: dos cajones Ninja, torre de dos cestas o cubetas de más de 9 litros. Esas están en <a href="/best-of/freidora-de-aire-ninja">Ninja</a> y en las <a href="/best-of/freidora-de-aire-grande">freidoras grandes</a>. Cecotec, modelo a modelo, está en la <a href="/best-of/freidora-de-aire-cecotec">guía Cecotec</a>; Cosori, en la <a href="/best-of/freidora-de-aire-cosori">guía Cosori</a>.</p>
+    <p>Si todavía no tienes marca, empieza por la <a href="/mejor-freidora-de-aire">comparativa de las mejores freidoras de aire</a>. Aquí se queda fuera lo que sube el presupuesto por una función que igual no necesitas: dos cajones Ninja, torre de dos cestas o cubetas de más de 9 litros. Esas están en <a href="/best-of/freidora-de-aire-ninja">Ninja</a>, en las <a href="/best-of/freidora-de-aire-grande">freidoras grandes</a> y, juntas, en la <a href="/mejor-freidora-de-aire-dos-cestas">comparativa de dos cestas</a>. Cecotec, modelo a modelo, está en la <a href="/best-of/freidora-de-aire-cecotec">guía Cecotec</a>; Cosori, en la <a href="/best-of/freidora-de-aire-cosori">guía Cosori</a>.</p>
     <p>Las cifras salen de las fichas guardadas el 19 de noviembre de 2026. Las notas y el número de reseñas cambian. Cada botón abre la ficha vigente. El 14 de noviembre de 2026, en la comparativa Cecotec, la Duoheat 4000 era el producto nuevo de menos gasto y la Window 4000 iba detrás. Ese orden puede haber cambiado: el botón enseña el precio de hoy.</p>
     <p>Como asociados de Amazon, obtenemos ingresos por las compras que salen desde los enlaces de esta página. Para ti el precio es el de Amazon en ese momento. No publicamos un importe fijo.</p>
 
